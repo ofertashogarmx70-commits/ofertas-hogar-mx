@@ -1,0 +1,72 @@
+[
+  {
+    "id": 10,
+    "code": "#010",
+    "code_num": "010",
+    "title": "Juego de Sartenes con Antiadherente Ekco Hippie Chic de Aluminio 3 Piezas [18,20,24 cm]",
+    "summary": "Problema de sartenes con adherencia, dificultando la limpieza y cocinar sin complicaciones.",
+    "category": "Cocina",
+    "price": "629",
+    "currency": "MXN",
+    "is_full": false,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_750420-MLA107603262379_022026-O.webp",
+    "url": "https://meli.la/2ZpXLD5",
+    "updated_at": "2026-12-20T23:29:49.769765+00:00"
+  },
+  {
+    "id": 9,
+    "code": "#009",
+    "code_num": "009",
+    "title": "Espejo de Baño LED LuzMascota con Hora Digital y Antivaho de 40x60 cm",
+    "summary": "Muestran un espejo nublado en el baño que dificulta la limpieza y aseo personal diariamente.",
+    "category": "Baño",
+    "price": "905",
+    "currency": "MXN",
+    "is_full": false,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_952620-MLA109014591455_032026-O.webp",
+    "url": "https://meli.la/1QrcKFe",
+    "updated_at": "2026-12-20T17:17:30.852570+00:00"
+  },
+  {
+    "id": 8,
+    "code": "#008",
+    "code_num": "008",
+    "title": "Espejos Led Touch Espejo De 115×35 Cm 3luces ,válido Para Suelos, Paredes Horizontales Y Verticales, Vestidores Y Diversos Espacios",
+    "summary": "Problema de iluminación inadecuada en el espejo del baño que dificulta maquillarse correctamente.",
+    "category": "Baño",
+    "price": "1,602",
+    "currency": "MXN",
+    "is_full": false,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_616244-MLA113936499723_062026-O.webp",
+    "url": "https://meli.la/2ZiFryN",
+    "updated_at": "2026-12-19T23:14:07.837570+00:00"
+  },
+  {
+    "id": 7,
+    "code": "#007",
+    "code_num": "007",
+    "title": "Organizador Baño Organizador Ducha Repisa Baño Estante Baño Repisa Ducha Estante Ducha Repisa Adhesiva Estante Adhesivo Organizador Pared Negro Sin Taladro Sin Perforar 5 Niveles Multifuncional",
+    "summary": "El desorden en el baño que dificulta la organización y la limpieza",
+    "category": "Baño",
+    "price": "494",
+    "currency": "MXN",
+    "is_full": false,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_900960-MLA119119299333_102026-O.webp",
+    "url": "https://meli.la/2Var4L9",
+    "updated_at": "2026-12-19T22:40:00.553418+00:00"
+  },
+  {
+    "id": 6,
+    "code": "#006",
+    "code_num": "006",
+    "title": "Recipientes Herméticos De Plástico Almacenamiento Cocina 5pz",
+    "summary": "Recipiente hermético que previene deshidratación y mal olor en los alimentos",
+    "category": "Cocina",
+    "price": "298",
+    "currency": "MXN",
+    "is_full": false,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_876878-MLA113940097262_072026-O.webp",
+    "url": "https://meli.la/1JfQ3QR",
+    "updated_at": "2026-12-18T19:29:39.727905+00:00"
+  }
+]

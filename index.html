@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ofertas Hogar MX — Catálogo de Soluciones en Mercado Libre</title>
+  <meta name="description" content="Busca el código # del producto que viste en el video y entra directo a Mercado Libre. Únete a nuestro Canal de WhatsApp para cupones diarios y rebajas flash." />
+  <meta name="theme-color" content="#0B1020" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="./" class="brand" id="brandLink">
+        <span class="brand-icon" aria-hidden="true">🏠</span>
+        <div>
+          <strong id="brandName">Ofertas Hogar MX</strong>
+          <small>Catálogo oficial por #código · Mercado Libre MX</small>
+        </div>
+      </a>
+      <a class="btn-wa-mini" id="topWaBtn" href="https://whatsapp.com/channel/0029Vb9ZjXT8aKvOQ0UEAe3m" target="_blank" rel="noopener noreferrer">
+        💬 WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Cintillo destacado de cupones diarios + WhatsApp -->
+    <section class="wa-banner" aria-label="Canal de WhatsApp y cupones diarios">
+      <div class="wa-banner-content">
+        <div class="wa-pill">🎟️ EXCLUSIVO WHATSAPP</div>
+        <h1>Más rebajas y cupones diarios exclusivos en nuestro Canal de WhatsApp</h1>
+        <p>Publicamos cupones activos de Mercado Libre y ofertas relámpago antes de que se agoten. <strong>🔔 Activa la campanita al entrar.</strong></p>
+      </div>
+      <div class="wa-banner-cta">
+        <a class="btn-wa-primary" id="bannerWaBtn" href="https://whatsapp.com/channel/0029Vb9ZjXT8aKvOQ0UEAe3m" target="_blank" rel="noopener noreferrer">
+          💬 Unirme gratis al Canal de WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- Cupones activos (se muestra automáticamente cuando agregas cupones con /cupon) -->
+    <section class="coupons-section hidden" id="couponsSection" aria-label="Cupones activos de Mercado Libre">
+      <div class="section-head">
+        <h2>⚡ Cupones activos hoy en Mercado Libre</h2>
+        <span class="badge-live">Actualizado</span>
+      </div>
+      <div class="coupons-grid" id="couponsGrid"></div>
+    </section>
+
+    <!-- Buscador instantáneo por #código o palabra -->
+    <section class="search-panel" aria-label="Buscador de productos por código">
+      <label for="searchInput" class="search-label">
+        🔎 ¿Viste un video? Escribe el <strong>#código</strong> (ej. <code>#010</code>) o el nombre del producto:
+      </label>
+      <div class="search-box">
+        <input
+          type="search"
+          id="searchInput"
+          inputmode="search"
+          autocomplete="off"
+          placeholder="Ej. #010, sartenes, baño, recipientes..."
+          aria-label="Buscar por código o nombre del producto"
+        />
+        <button type="button" id="clearSearchBtn" class="clear-btn hidden" aria-label="Limpiar búsqueda">✕</button>
+      </div>
+      <div class="chips" id="categoryChips" role="tablist" aria-label="Filtrar por categoría">
+        <button type="button" class="chip active" data-cat="Todos">Todos</button>
+        <button type="button" class="chip" data-cat="Cocina">🍳 Cocina</button>
+        <button type="button" class="chip" data-cat="Baño">🚿 Baño</button>
+        <button type="button" class="chip" data-cat="Orden">📦 Orden</button>
+        <button type="button" class="chip" data-cat="Limpieza">✨ Limpieza</button>
+        <button type="button" class="chip" data-cat="Hogar">🏠 Hogar</button>
+      </div>
+      <div class="search-meta">
+        <span id="resultsCount">Cargando catálogo...</span>
+        <button type="button" id="showAllBtn" class="link-btn hidden">Ver todos los productos</button>
+      </div>
+    </section>
+
+    <!-- Catálogo de productos -->
+    <section class="products-grid" id="productsGrid" aria-live="polite"></section>
+
+    <!-- Estado vacío -->
+    <section class="empty-state hidden" id="emptyState">
+      <p class="empty-emoji">🔍</p>
+      <h3>No encontramos ese código o producto</h3>
+      <p>Prueba escribir solo el número (por ejemplo <strong>010</strong>) o entra a nuestro Canal de WhatsApp para ver las ofertas más recientes.</p>
+      <div class="empty-actions">
+        <button type="button" id="resetFiltersBtn" class="btn-secondary">Ver todo el catálogo</button>
+        <a class="btn-wa-primary" id="emptyWaBtn" href="https://whatsapp.com/channel/0029Vb9ZjXT8aKvOQ0UEAe3m" target="_blank" rel="noopener noreferrer">
+          💬 Ir al Canal de WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- Botón opcional de vitrina ML si está configurada -->
+    <section class="storefront-box hidden" id="storefrontBox">
+      <a class="btn-secondary" id="storefrontLink" href="#" target="_blank" rel="noopener noreferrer sponsored">
+        🏠 Ver más recomendados en nuestra lista de Mercado Libre
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-wa">
+        🎟️ ¿Buscas más descuentos?
+        <a id="footerWaLink" href="https://whatsapp.com/channel/0029Vb9ZjXT8aKvOQ0UEAe3m" target="_blank" rel="noopener noreferrer">
+          Únete al Canal de WhatsApp de Ofertas Hogar MX →
+        </a>
+      </p>
+      <p class="disclosure">
+        ℹ️ Aviso de transparencia: participamos en el Programa de Afiliados de Mercado Libre.
+        Los enlaces abren directamente el sitio oficial de Mercado Libre; si realizas una compra,
+        podemos recibir una pequeña comisión sin ningún costo extra para ti. Los precios y existencias pueden variar en Mercado Libre.
+      </p>
+      <p class="updated-note" id="updatedNote"></p>
+    </div>
+  </footer>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
