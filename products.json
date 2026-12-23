@@ -1,5 +1,19 @@
 [
   {
+    "id": 14,
+    "code": "#014",
+    "code_num": "014",
+    "title": "Alfombra Decorativa Sala De Estar Y Dormitorio 160 X 230 Cm Gris Puro",
+    "summary": "Alfombra para mantener el área de sala ordenada y acogedora.",
+    "category": "Hogar",
+    "price": "1,011",
+    "currency": "MXN",
+    "is_full": false,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_766031-MLA99923238175_112025-O.webp",
+    "url": "https://meli.la/1YK4sfU",
+    "updated_at": "2026-12-23T18:54:27.512538+00:00"
+  },
+  {
     "id": 13,
     "code": "#013",
     "code_num": "013",
@@ -11,7 +25,7 @@
     "is_full": false,
     "image": "https://http2.mlstatic.com/D_NQ_NP_915515-MLA95657706350_102025-O.webp",
     "url": "https://meli.la/2PM8sQD",
-    "updated_at": "2026-12-23T01:12:14.739408+00:00"
+    "updated_at": "2026-12-23T01:13:09.545652+00:00"
   },
   {
     "id": 11,
